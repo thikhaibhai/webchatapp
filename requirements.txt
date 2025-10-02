@@ -1,0 +1,11 @@
+streamlit
+faiss-cpu
+numpy
+sentence-transformers
+langchain
+trafilatura
+requests-html
+requests
+beautifulsoup4
+python-dotenv
+google-genai
